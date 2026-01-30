@@ -89,3 +89,4 @@ btnA4.addEventListener("click", () => {
   parrafo1.innerHTML +=  "<br>El tipo de resultado es " + typeof(Cadena+Numero);
 
 });
+
